@@ -82,7 +82,7 @@ jobs:
         FALKORDB_PORT: 6379
 
     - name: Upload coverage reports to Codecov
-      uses: codecov/codecov-action@1af58845a975a7985b0beb0cbe6fbbb71a41dbad # v5
+      uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v5
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
         slug: FalkorDB/jena-falkordb-adapter
